@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>information for shopping</title>
+    <link rel="stylesheet" href="./css//fonts.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <section class="main">
+
+            <div class="main__user-information">
+                <span class="user-informatiom__title">
+                    اطلاعات کاربری <span class="user-informatiom__title-second">شما</span>
+                </span>
+
+                <div class="user-information__line">
+                    <div class="user-information__line__detail"></div>
+                </div>
+
+
+                <section class="user-informatiom__reciver">
+
+
+                    <h3 class="user-informatiom__reciver__title">
+                        اطلاعات تحویل گیرنده
+                    </h3>
+
+
+                    <div class="user-information__reciver__inputs">
+
+                        <div class="reciver-input">
+                            <label for="name" class="reciver-input__label">نام و نام خانوادگی</label>
+                            <input class="reciver-input__detail" id="name">
+                        </div>
+
+                        <div class="reciver-input">
+                            <label for="number" class="reciver-input__label"> شماره تماس گیرنده </label>
+                            <input class="reciver-input__detail" id="number">
+                        </div>
+
+
+                    </div>
+
+                    <div class="user-information__reciver__address">
+                        <h3 class="reciver__address__detail">آدرس تحویل</h3>
+                        <div class="reciver__address">
+                            <span class="reciver__address__plus">+</span>
+                            <span class="reciver__address__text">انتخاب آدرس</span>
+                        </div>
+
+                    </div>
+
+                    <div class="user-information__reciver__inputs">
+
+                        <div class="reciver-input">
+                            <label for="province" class="reciver-input__label">استان</label>
+                            <input class="reciver-input__detail" id="province">
+                        </div>
+
+                        <div class="reciver-input">
+                            <label for="city" class="reciver-input__label"> شهر </label>
+                            <select class="reciver-input__detail reciver-input__select" id="city">
+                                <option class="reciver-input__detail__option" value="tehran">تهران</option>
+                                <option class="reciver-input__detail__option" value="mashhad">مشهد</option>
+                                <option class="reciver-input__detail__option" value="isfahan">اصفهان</option>
+                                <option class="reciver-input__detail__option" value="shiraz">شیراز</option>
+                                <option class="reciver-input__detail__option" value="tabriz">تبریز</option>
+                                <option class="reciver-input__detail__option" value="ahvaz">اهواز</option>
+                                <option class="reciver-input__detail__option" value="kerman">کرمان</option>
+                                <option class="reciver-input__detail__option" value="yazd">یزد</option>
+                                <option class="reciver-input__detail__option" value="rasht">رشت</option>
+                                <option class="reciver-input__detail__option" value="arak">اراک</option>
+                            </select>
+                        </div>
+
+                        <div class="reciver-input">
+                            <label for="number-plate" class="reciver-input__label"> پلاک </label>
+                            <input class="reciver-input__detail" id="number-plate">
+                        </div>
+
+                        <div class="reciver-input">
+                            <label for="postal-code" class="reciver-input__label"> کدپستی </label>
+                            <input class="reciver-input__detail" id="postal-code">
+                        </div>
+
+                        <div class="reciver-input  reciver-input__postal-address">
+                            <label for="postal-address" class="reciver-input__label"> نشانی پستی </label>
+                            <input class="reciver-input__detail" id="postal-address">
+                        </div>
+
+
+                    </div>
+
+                    <div class="user-informatiom__reciver__send">
+                        <div class="reciver-send">
+                            <h3 class="reciver-send__title"><span class="reciver-send__title__detail">انتخاب</span> نحوه
+                                ی ارسال</h3>
+                            <span class="reciver-send__text">3 محصول در سبد خرید</span>
+                        </div>
+                    </div>
+
+                    <div class="user-informatiom__reciver__line"></div>
+
+                    <div class="user-information__reciver__send__select">
+
+                        <label class="send__select  shipping-option">
+                            <input type="radio" name="shipping-method" value="tipax" class="shipping-radio" checked>
+
+
+                            <div class="send__select__type ">
+                                <img src="./assets/images/tick-square.svg" class="send__select__type__tick">
+                                <span class="send__select__type__text">تیپاکس با بیمه (1 تا 3 روز کاری)</span>
+                            </div>
+                            <div class="send__select__price">
+                                <span class="send__select__price__number">45,000</span>
+                                <span class="send__select__price__text">تومان</span>
+                            </div>
+
+                        </label>
+
+                        <label class="send__select shipping-option">
+                            <input type="radio" name="shipping-method" value="post" class="shipping-radio">
+                            <div class="send__select__type">
+                                <img src="./assets/images/tick-square-.svg" class="send__select__type__tick">
+                                <span class="send__select__type__text">پست پیشتاز (2 تا 5روز کاری)</span>
+                            </div>
+                            <div class="send__select__price">
+                                <span class="send__select__price__number">80,000</span>
+                                <span class="send__select__price__text">تومان</span>
+                            </div>
+                        </label>
+
+                    </div>
+
+                </section>
+            </div>
+
+
+
+            <div class="main__shopping-information">
+
+                <h3 class="shopping-information__title">
+                    اطلاعات <span class="information__title__second">خرید</span>
+                </h3>
+                <div class="shopping-information__line"> </div>
+
+
+                <section class="shopping-informatiom__sections">
+
+                    <section class="shopping-informatiom__section">
+
+                        <div class="shopping-information__img">
+                            <img class="information__img__detail" src="./assets/images/section-img-1.png">
+                        </div>
+
+                        <div class="shopping-information__description">
+                            <div class="information__description__title">
+                                <div class="description__title__name">
+                                    <span class="description__title__name-english">
+
+                                        Hugo Just Different
+                                    </span>
+
+                                    <span class="description__title__name-persian">
+                                        هوگو بوس جاست دیفرنت
+                                    </span>
+                                </div>
+                                <div class="description__title__capacity">
+                                    <span class="title__name__capacity">۱۰۰ میل</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="shopping-information__footer">
+
+                            <div class="footer__price">
+                                <div class="footer__price__number">1,550,000</div>
+                                <div class="footer__price__text">تومان</div>
+                            </div>
+
+                            <div class="footer__quantity-Controls">
+                                <button class="footer__quantity-Controls__add">+</button>
+                                <button class="footer__quantity-Controls__delete">-</button>
+                            </div>
+                            <div class="footer__trash">
+                                <img src="./assets/images/trash.svg" class="footer__trash__detail">
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+                    <section class="shopping-informatiom__section">
+
+                        <div class="shopping-information__img">
+                            <img class="information__img__detail" src="./assets/images/section-img-2.png">
+                        </div>
+                        <div class="shopping-information__description">
+
+                            <div class="information__description__title">
+
+                                <div class="description__title__name">
+
+                                    <span class="description__title__name-english">
+
+                                        Hugo Just Different
+                                    </span>
+
+                                    <span class="description__title__name-persian">
+                                        هوگو بوس جاست دیفرنت
+                                    </span>
+
+
+                                </div>
+
+                                <div class="description__title__capacity">
+                                    <span class="title__name__capacity">۱۰۰ میل</span>
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+
+                        <div class="shopping-information__footer">
+
+                            <div class="footer__price">
+                                <div class="footer__price__number">1,550,000</div>
+                                <div class="footer__price__text">تومان</div>
+                            </div>
+
+                            <div class="footer__quantity-Controls">
+                                <button class="footer__quantity-Controls__add">+</button>
+                                <button class="footer__quantity-Controls__delete">-</button>
+                            </div>
+                            <div class="footer__trash">
+                                <img src="./assets/images/trash.svg" class="footer__trash__detail">
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+
+                    <section class="shopping-informatiom__section">
+
+                        <div class="shopping-information__img">
+                            <img class="information__img__detail" src="./assets/images/section-img-3.png">
+                        </div>
+
+                        <div class="shopping-information__description">
+                            <div class="information__description__title">
+                                <div class="description__title__name">
+                                    <span class="description__title__name-english">
+
+                                        Hugo Just Different
+                                    </span>
+
+                                    <span class="description__title__name-persian">
+                                        هوگو بوس جاست دیفرنت
+                                    </span>
+                                </div>
+
+                                <div class="description__title__capacity">
+                                    <span class="title__name__capacity">۱۰۰ میل</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="shopping-information__footer">
+
+                            <div class="footer__price">
+                                <div class="footer__price__number">1,550,000</div>
+                                <div class="footer__price__text">تومان</div>
+                            </div>
+
+                            <div class="footer__quantity-Controls">
+                                <button class="footer__quantity-Controls__add">+</button>
+                                <button class="footer__quantity-Controls__delete">-</button>
+                            </div>
+                            <div class="footer__trash">
+                                <img src="./assets/images/trash.svg" class="footer__trash__detail">
+                            </div>
+
+
+                        </div>
+
+                    </section>
+
+
+                </section>
+
+                <section class="shopping-informatiom__invoice">
+
+                    <div class="informatiom__invoice__top">
+
+                        <div class="top__detail">
+                            <span class="top__detail__caption">خرید شما</span>
+                            <div class="top__detail__caption__price">
+                                <span class="top__detail__caption__price__number">1,450,000</span>
+                                <span class="top__detail__caption__price__text">تومان</span>
+                            </div>
+
+                        </div>
+
+                        <div class="top__detail">
+                            <span class="top__detail__caption">هزینه ارسال: </span>
+                            <div class="top__detail__caption__price">
+                                <span class="top__detail__caption__price__number">0</span>
+                                <span class="top__detail__caption__price__text">تومان</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="top__line">
+                        <div class="top__detail__line">
+                        </div>
+                    </div>
+
+                    <div class="informatiom__invoice__bottem">
+
+                        <div class="bottom__detail">
+                            <span class="bottom__detail__caption"> مبلغ قابل پرداخت: </span>
+                            <div class="bottom__detail__caption__price">
+                                <span class="bottom__detail__caption__price__number">8,450,000</span>
+                                <span class="bottom__detail__caption__price__text">تومان</span>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                </section>
+
+                <div class="shopping-informatiom__payment">
+
+                    <div class="informatiom__payment__img">
+
+                        <img class="payment__img" src="./assets/images/Frame.png">
+                    </div>
+
+                    <span class="informatiom__payment__text">پرداخت امن با کارت‌های عضو شتاب از طریق درگاه زیبال</span>
+
+                </div>
+
+                <div class="informatiom__payment__button">
+
+                    <button class="payment__button__detail">
+                        پرداخت و خرید محصول
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>
